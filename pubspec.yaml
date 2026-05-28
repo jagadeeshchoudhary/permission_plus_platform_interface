@@ -1,12 +1,11 @@
 name: permission_plus_platform_interface
-description: "The platform interface for permission_plus, which is a Flutter plugin for handling permissions on various platforms."
+description: "A common platform interface for the permission_plus plugin."
 
 version: 0.0.1
 
 homepage: https://github.com/jagadeeshchoudhary/permission_plus_platform_interface
 repository: https://github.com/jagadeeshchoudhary/permission_plus_platform_interface/tree/main
 issue_tracker: https://github.com/jagadeeshchoudhary/permission_plus_platform_interface/issues
-
 
 environment:
   sdk: ^3.12.0
@@ -15,10 +14,9 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
+  plugin_platform_interface: ^2.1.8
 
 dev_dependencies:
+  flutter_lints: ^6.0.0
   flutter_test:
     sdk: flutter
-  flutter_lints: ^6.0.0
-
-flutter:
