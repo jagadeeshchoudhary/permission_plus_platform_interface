@@ -1,0 +1,1 @@
+enum LocationAccuracy { reduced, precise }
