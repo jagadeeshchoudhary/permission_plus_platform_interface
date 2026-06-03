@@ -12,4 +12,4 @@ This package defines the abstract `PermissionPlusPlatform` contract, shared type
 
 ## Issues
 
-Report issues and feature requests on the [issue tracker](https://github.com/jagadeeshchoudhary/permission_plus/issues).
+Report issues and feature requests on the [issue tracker](https://github.com/jagadeeshchoudhary/permission_plus_platform_interface/issues).
